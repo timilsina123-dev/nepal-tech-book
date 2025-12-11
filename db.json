@@ -1,0 +1,257 @@
+{
+  "topseller": [
+    {
+      "title": "Grade SHeet",
+
+      "category": "Template",
+      "description": "Comprehensive guide to modern web design with practical examples and templates",
+      "downloads": "12.5k",
+      "ratings": "4.9 (2.3k)",
+      "popularity": "Bestseller"
+    },
+    {
+      "title": "Complete Web Design Masterclass",
+      "category": "eBook",
+      "description": "Comprehensive guide to modern web design with practical examples and templates",
+      "downloads": "12.5k",
+      "ratings": "4.9 (2.3k)",
+      "popularity": "Bestseller"
+    },
+    {
+      "title": "Complete Web Design Masterclass",
+      "category": "eBook",
+      "description": "Comprehensive guide to modern web design with practical examples and templates",
+      "downloads": "12.5k",
+      "ratings": "4.9 (2.3k)",
+      "popularity": "Bestseller"
+    },
+    {
+      "title": "Complete Web Design Masterclass",
+      "category": "eBook",
+      "description": "Comprehensive guide to modern web design with practical examples and templates",
+      "downloads": "12.5k",
+      "ratings": "4.9 (2.3k)",
+      "popularity": "Bestseller"
+    }
+  ],
+  "recentuploads": [
+    {
+      "title": "Grade SHeet",
+
+      "category": "Template",
+      "description": "Comprehensive guide to modern web design with practical examples and templates",
+      "downloads": "12.5k",
+      "ratings": "4.9 (2.3k)",
+      "popularity": "Bestseller"
+    },
+    {
+      "title": "Complete Web Design Masterclass",
+      "category": "eBook",
+      "description": "Comprehensive guide to modern web design with practical examples and templates",
+      "downloads": "12.5k",
+      "ratings": "4.9 (2.3k)",
+      "popularity": "Bestseller"
+    },
+    {
+      "title": "Complete Web Design Masterclass",
+      "category": "eBook",
+      "description": "Comprehensive guide to modern web design with practical examples and templates",
+      "downloads": "12.5k",
+      "ratings": "4.9 (2.3k)",
+      "popularity": "Bestseller"
+    },
+    {
+      "title": "Complete Web Design Masterclass",
+      "category": "eBook",
+      "description": "Comprehensive guide to modern web design with practical examples and templates",
+      "downloads": "12.5k",
+      "ratings": "4.9 (2.3k)",
+      "popularity": "Bestseller"
+    }
+  ],
+  "digitalproducts": [
+    {
+      "title": "Grade SHeet",
+      "price": "99",
+      "discountPrice": "49",
+      "category": "Template",
+      "description": "Comprehensive guide to modern web design with practical examples and templates",
+      "downloads": "12.5k",
+      "ratings": "4.9 (2.3k)",
+      "popularity": "Bestseller"
+    },
+    {
+      "title": "Complete Web Design Masterclass",
+      "category": "eBook",
+      "price": "99",
+      "discountPrice": "49",
+      "description": "Comprehensive guide to modern web design with practical examples and templates",
+      "downloads": "12.5k",
+      "ratings": "4.9 (2.3k)",
+      "popularity": "Bestseller"
+    },
+    {
+      "title": "Project Management Tool Pro",
+      "category": "software",
+      "price": "149",
+      "discountPrice": "79",
+      "description": "Powerful project management software with team collaboration features.",
+      "downloads": "8.2k",
+      "ratings": "4.8 (1.8k)",
+      "image": "/project.svg",
+      "popularity": "New"
+    },
+    {
+      "title": "Complete Web Design Masterclass",
+      "category": "eBook",
+      "price": "89",
+      "discountPrice": "39",
+      "image": "/uikit.svg",
+      "description": "Comprehensive guide to modern web design with practical examples and templates",
+      "downloads": "12.5k",
+      "ratings": "4.9 (2.3k)",
+      "popularity": "Popular"
+    }
+  ],
+  "handpickedproducts": [
+    {
+      "title": "Complete Web Design Masterclass",
+      "price": "99",
+      "discountPrice": "49",
+      "image": "/project.svg",
+      "category": "Course",
+      "description": "Learn modern web design from scratch. Includes Figma, HTML, CSS, and responsive design.",
+
+      "ratings": "4.9 (234)",
+      "popularity": "Best Seller"
+    },
+    {
+      "title": "Premium UI Design System",
+      "category": "Template",
+      "price": "79",
+      "discountPrice": "39",
+      "image": "/project.svg",
+      "description": "Complete design system with 500+ components, icons, and ready-to-use templates.",
+
+      "ratings": "4.8 (189)",
+      "popularity": "Trending"
+    },
+    {
+      "title": "Productivity Suite Pro",
+      "category": "Software",
+      "price": "149",
+      "discountPrice": "89",
+      "description": "All-in-one productivity tools for teams. Task management, time tracking, and more.",
+
+      "ratings": "5.0 (156)",
+      "image": "/project.svg"
+    },
+    {
+      "title": "Digital Marketing Mastery",
+      "category": "eBook",
+      "price": "59",
+      "discountPrice": "29",
+      "image": "/uikit.svg",
+      "description": "Complete guide to modern digital marketing strategies and tactics for 2024.",
+
+      "ratings": "4.7 (312)"
+    },
+    {
+      "title": "Full Stack Development 2024",
+      "category": "Course",
+      "price": "89",
+      "discountPrice": "39",
+
+      "image": "/uikit.svg",
+      "description": "Become a full stack developer with React, Node.js, and modern frameworks.",
+
+      "ratings": "4.9 (445)"
+    },
+    {
+      "title": "Social Media Template Pack",
+      "category": "Template",
+      "price": "49",
+      "discountPrice": "24",
+      "image": "/uikit.svg",
+      "description": "1000+ ready-to-use social media templates for Instagram, Facebook, and more.",
+
+      "ratings": "4.8 (278)"
+    }
+  ],
+  "courses": [
+    {
+      "title": "Grade SHeet",
+
+      "category": "Template",
+      "description": "Comprehensive guide to modern web design with practical examples and templates",
+      "downloads": "12.5k",
+      "ratings": "4.9 (2.3k)",
+      "popularity": "Bestseller"
+    },
+    {
+      "title": "Complete Web Design Masterclass",
+      "category": "eBook",
+      "description": "Comprehensive guide to modern web design with practical examples and templates",
+      "downloads": "12.5k",
+      "ratings": "4.9 (2.3k)",
+      "popularity": "Bestseller"
+    },
+    {
+      "title": "Complete Web Design Masterclass",
+      "category": "eBook",
+      "description": "Comprehensive guide to modern web design with practical examples and templates",
+      "downloads": "12.5k",
+      "ratings": "4.9 (2.3k)",
+      "popularity": "Bestseller"
+    },
+    {
+      "title": "Complete Web Design Masterclass",
+      "category": "eBook",
+      "description": "Comprehensive guide to modern web design with practical examples and templates",
+      "downloads": "12.5k",
+      "ratings": "4.9 (2.3k)",
+      "popularity": "Bestseller"
+    },
+    {
+      "title": "Grade SHeet",
+
+      "category": "Template",
+      "description": "Comprehensive guide to modern web design with practical examples and templates",
+      "downloads": "12.5k",
+      "ratings": "4.9 (2.3k)",
+      "popularity": "Bestseller"
+    },
+    {
+      "title": "Complete Web Design Masterclass",
+      "category": "eBook",
+      "description": "Comprehensive guide to modern web design with practical examples and templates",
+      "downloads": "12.5k",
+      "ratings": "4.9 (2.3k)",
+      "popularity": "Bestseller"
+    },
+    {
+      "title": "Complete Web Design Masterclass",
+      "category": "eBook",
+      "description": "Comprehensive guide to modern web design with practical examples and templates",
+      "downloads": "12.5k",
+      "ratings": "4.9 (2.3k)",
+      "popularity": "Bestseller"
+    },
+    {
+      "title": "Complete Web Design Masterclass",
+      "category": "eBook",
+      "description": "Comprehensive guide to modern web design with practical examples and templates",
+      "downloads": "12.5k",
+      "ratings": "4.9 (2.3k)",
+      "popularity": "Bestseller"
+    },
+    {
+      "title": "Complete Web Design Masterclass",
+      "category": "eBook",
+      "description": "Comprehensive guide to modern web design with practical examples and templates",
+      "downloads": "12.5k",
+      "ratings": "4.9 (2.3k)",
+      "popularity": "Bestseller"
+    }
+  ]
+}
