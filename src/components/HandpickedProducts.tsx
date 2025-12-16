@@ -1,30 +1,10 @@
-import React, { useEffect, useState } from "react";
-import { authApi } from "../service/authService";
 import RatingIcon from "./../assets/ratingIcon.svg";
-interface handpickedItem {
-  title: string;
-  discountPrice: string;
-  category: string;
-  price: string;
-  image: string;
-  popularity?: string;
-  description: string;
-  ratings: string;
-}
+import { Link } from "react-router-dom";
+import { useData } from "../context/DataContext";
 
 function HandpickedProducts() {
-  const [handpickedProducts, setHandpickedProducts] = useState<
-    handpickedItem[]
-  >([]);
-  useEffect(() => {
-    async function fetchProducts() {
-      const res = await authApi.handpickedproducts();
-      const data = res.data;
-      console.log(data);
-      setHandpickedProducts(data);
-    }
-    fetchProducts();
-  }, []);
+  const { handpickedProducts } = useData();
+
   return (
     <div className="mt-14 px-4">
       <div className="flex">
@@ -81,9 +61,11 @@ function HandpickedProducts() {
                   <h1 className="line-through">RS{el.price}</h1>
                   <h1 className="font-bold">RS {el.discountPrice}</h1>
                 </div>
-                <button className="rounded bg-gradient-to-r from-[#6366F1] to-[#8B5CF6] px-6 py-1.5 font-semibold text-white">
-                  Download
-                </button>
+                <Link to={`/description/${el.id}`}>
+                  <button className="rounded bg-gradient-to-r from-[#6366F1] to-[#8B5CF6] px-6 py-1.5 font-semibold text-white">
+                    Download
+                  </button>
+                </Link>
               </div>
             </div>
           </div>

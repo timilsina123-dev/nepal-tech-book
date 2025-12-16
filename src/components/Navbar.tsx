@@ -1,10 +1,12 @@
 import { useEffect, useState } from "react";
 import NavImage from "./../assets/navImage.svg";
 import { Search, ShoppingCart, Menu, X } from "lucide-react";
-import { NavLink } from "react-router-dom";
+import { Link, NavLink } from "react-router-dom";
+import { useData } from "../context/DataContext";
 function Navbar() {
   const [show, setShow] = useState(false);
-
+  const { cart } = useData();
+  const cartLength = cart.length;
   useEffect(() => {
     if (show) {
       document.body.classList.add("overflow-x-hidden");
@@ -48,12 +50,21 @@ function Navbar() {
             <button>
               <Search className="max-sm:h-5 max-sm:w-5" />
             </button>
-            <button>
-              <ShoppingCart className="max-sm:h-5 max-sm:w-5" />
-            </button>
-            <button className="hidden rounded bg-gradient-to-r from-[#6366F1] to-[#8B5CF6] px-4 py-1 text-white sm:block">
-              Sign In
-            </button>
+            <Link to="/cart">
+              <button className="relative">
+                <ShoppingCart className="max-sm:h-5 max-sm:w-5" />
+                {cartLength > 0 && (
+                  <span className="absolute -top-1 left-4 rounded-full bg-[#EC4899] px-1 text-xs">
+                    {cartLength}
+                  </span>
+                )}
+              </button>
+            </Link>
+            <Link to="/signin">
+              <button className="hidden rounded bg-gradient-to-r from-[#6366F1] to-[#8B5CF6] px-4 py-1 text-white sm:block">
+                Sign In
+              </button>
+            </Link>
             <button className="sm:hidden" onClick={() => setShow(true)}>
               <Menu className="h-6 w-6" />
             </button>
@@ -81,9 +92,11 @@ function Navbar() {
             </NavLink>
             <li>About</li>
             <li>Contact</li>
-            <button className="rounded bg-gradient-to-r from-[#6366F1] to-[#8B5CF6] px-8 py-1 text-white">
-              Sign In
-            </button>
+            <Link to="/signin" onClick={handleToggle}>
+              <button className="rounded bg-gradient-to-r from-[#6366F1] to-[#8B5CF6] px-8 py-1 text-white">
+                Sign In
+              </button>
+            </Link>
           </ul>
         </div>
         <div

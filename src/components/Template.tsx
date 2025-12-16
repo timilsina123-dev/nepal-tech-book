@@ -16,6 +16,7 @@ function Template() {
     el.title.toLowerCase().includes(text.toLowerCase())
   );
   useEffect(() => {
+    window.scrollTo(0, 0);
     async function fetchCourses() {
       const res = await authApi.templatecourses();
       const data = res.data;
